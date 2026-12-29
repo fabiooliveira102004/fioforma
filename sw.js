@@ -1,6 +1,6 @@
 // A versão e a lista são escritas quando se constrói a app. Ver vite.config.ts.
-const VERSAO = 'fioforma-my8sdu2o', PESADOS = 'fioforma-modelos-1'
-const LISTA = ["assets/dist-R1OuBOnG.js","assets/drag-measure-sHfb7Zab.js","assets/index-CiZxQztS.js","assets/index-CvJ7jN4J.css","assets/layout-fetched-CHgFa51Q.js","assets/measure-DtSID1pm.js","assets/recorte.worker-D-tiHKRh.js","icones/apple-touch-icon.png","icones/icone-192.png","icones/icone-512.png","icones/simbolo.svg","./","manifest.webmanifest"]
+const VERSAO = 'fioforma-my938w4e', PESADOS = 'fioforma-modelos-1'
+const LISTA = ["assets/dist-R1OuBOnG.js","assets/drag-measure-DPRSO_bW.js","assets/index-BSXmZ7dh.js","assets/index-BqLZiLXf.css","assets/layout-fetched-C01C4KTd.js","assets/measure-Do-7j-Lh.js","assets/recorte.worker-D-tiHKRh.js","icones/apple-touch-icon.png","icones/icone-192.png","icones/icone-512.png","icones/simbolo.svg","./","manifest.webmanifest"]
 
 self.addEventListener('install', (e) => { e.waitUntil(caches.open(VERSAO).then((c) => c.addAll(LISTA)).then(() => self.skipWaiting())) })
 self.addEventListener('activate', (e) => { e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k.startsWith('fioforma-') && k !== VERSAO && k !== PESADOS).map((k) => caches.delete(k)))).then(() => self.clients.claim())) })
