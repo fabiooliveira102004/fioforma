@@ -1,0 +1,10 @@
+{
+  "name": "Fioforma", "short_name": "Fioforma", "lang": "pt-PT", "description": "O teu roupeiro no telemóvel, que te ajuda a escolher o que vestir.",
+  "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#F5F1E8", "theme_color": "#F5F1E8",
+  "icons": [
+    { "src": "icones/icone-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icones/icone-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icones/icone-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [{ "name": "Juntar roupa", "url": "./#/adicionar" }, { "name": "Roupeiro", "url": "./#/roupeiro" }]
+}
